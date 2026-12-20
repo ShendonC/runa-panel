@@ -1,0 +1,11 @@
+target/
+target_stage/
+local/
+assets/sources/
+assets/themes/*.h264
+assets/AMDFamily17.bin
+*.mp4
+*.h264
+*.bin
+*.png
+*.jpg

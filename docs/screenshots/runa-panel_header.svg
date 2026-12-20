@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="RunaPanel README Header">
+  <title>RunaPanel — Runa Suite Header Wordmark</title>
+  <defs>
+    <linearGradient id="runapanel-hdr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D111E"/>
+      <stop offset="55%" stop-color="#080A12"/>
+      <stop offset="100%" stop-color="#06070D"/>
+    </linearGradient>
+    <linearGradient id="runapanel-hdr-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2BEEF6"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="runapanel-hdr-div" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2BEEF6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2BEEF6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="runapanel-hdr-glow" cx="14%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#2BEEF6" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="runapanel-hdr-clip">
+      <rect x="2" y="2" width="956" height="236" rx="24"/>
+    </clipPath>
+
+    <linearGradient id="rp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15192B"/>
+      <stop offset="50%" stop-color="#0A0D16"/>
+      <stop offset="100%" stop-color="#06080F"/>
+    </linearGradient>
+    <linearGradient id="rp-rim" x1="8%" y1="6%" x2="92%" y2="94%">
+      <stop offset="0%" stop-color="#2BEEF6"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="rp-specular" x1="0%" y1="0%" x2="72%" y2="72%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.26"/>
+      <stop offset="35%" stop-color="#F8FAFC" stop-opacity="0.07"/>
+      <stop offset="70%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rp-sheen" x1="0%" y1="0%" x2="65%" y2="82%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.075"/>
+      <stop offset="48%" stop-color="#F8FAFC" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="rp-glow-tl" cx="24%" cy="18%" r="68%">
+      <stop offset="0%" stop-color="#2BEEF6" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#2BEEF6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#2BEEF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rp-glow-br" cx="82%" cy="84%" r="60%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="rp-outer-glow" x="-14%" y="-14%" width="128%" height="128%">
+      <feGaussianBlur stdDeviation="6.5"/>
+    </filter>
+    <filter id="rp-glyph-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="rp-clip">
+      <rect x="24" y="24" width="464" height="464" rx="112" ry="112"/>
+    </clipPath>
+    <linearGradient id="rp-arc" x1="10%" y1="90%" x2="90%" y2="10%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2BEEF6"/>
+    </linearGradient>
+    <linearGradient id="rp-needle" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="rp-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="60%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2BEEF6"/>
+    </linearGradient>
+  
+  </defs>
+
+  <!-- Obsidian OLED Banner Surface -->
+  <g clip-path="url(#runapanel-hdr-clip)">
+    <rect x="2" y="2" width="956" height="236" rx="24" fill="url(#runapanel-hdr-bg)"/>
+    <rect x="2" y="2" width="956" height="236" fill="url(#runapanel-hdr-glow)"/>
+    <!-- Subtle top luminous hairline -->
+    <rect x="2" y="2" width="956" height="3" fill="url(#runapanel-hdr-accent)" opacity="0.85"/>
+    <!-- Subtle architectural grid dots on right -->
+    <g fill="#F8FAFC" opacity="0.05">
+      <circle cx="840" cy="48" r="2"/><circle cx="864" cy="48" r="2"/><circle cx="888" cy="48" r="2"/><circle cx="912" cy="48" r="2"/>
+      <circle cx="840" cy="72" r="2"/><circle cx="864" cy="72" r="2"/><circle cx="888" cy="72" r="2"/><circle cx="912" cy="72" r="2"/>
+      <circle cx="840" cy="96" r="2"/><circle cx="864" cy="96" r="2"/><circle cx="888" cy="96" r="2"/><circle cx="912" cy="96" r="2"/>
+    </g>
+  </g>
+  <rect x="2" y="2" width="956" height="236" rx="24" fill="none" stroke="url(#runapanel-hdr-accent)" stroke-opacity="0.34" stroke-width="1.5"/>
+
+  <!-- Embedded App Icon scaled cleanly to 184x184 at (32, 28) -->
+  <g transform="translate(32, 28) scale(0.359375)">
+
+  <g id="runa-panel-icon">
+    <!-- Subtle controlled outer OLED refraction halo -->
+    <rect x="28" y="28" width="456" height="456" rx="108" ry="108"
+          fill="none" stroke="url(#rp-rim)" stroke-width="8"
+          opacity="0.34" filter="url(#rp-outer-glow)"/>
+
+    <!-- Obsidian OLED squircle body -->
+    <g clip-path="url(#rp-clip)">
+      <rect x="24" y="24" width="464" height="464" rx="112" ry="112" fill="url(#rp-bg)"/>
+      <rect x="24" y="24" width="464" height="464" fill="url(#rp-glow-tl)"/>
+      <rect x="24" y="24" width="464" height="464" fill="url(#rp-glow-br)"/>
+      <path d="M 24 24 L 488 24 L 488 184 C 350 226 170 250 24 318 Z" fill="url(#rp-sheen)"/>
+    </g>
+
+    <!-- Inner top-left specular hairline -->
+    <rect x="34" y="34" width="444" height="444" rx="102" ry="102"
+          fill="none" stroke="url(#rp-specular)" stroke-width="1.8"/>
+
+    <!-- Crisp outer luminous gradient rim -->
+    <rect x="28" y="28" width="456" height="456" rx="108" ry="108"
+          fill="none" stroke="url(#rp-rim)" stroke-width="9"/>
+    <!-- Unifying RUNA twin-peak geometric feline ear crown -->
+    <path d="M 220 96 L 230 72 L 247 87 L 265 87 L 282 72 L 292 96"
+          fill="none" stroke="url(#rp-rim)" stroke-width="4.5"
+          stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <circle cx="256" cy="95" r="2.5" fill="url(#rp-rim)" opacity="0.62"/>
+
+    <!-- Concentric recessed dial track (cx=256, cy=262, r=108; outer top y=142 >= 44px below crown) -->
+    <path d="M 162.47 316.00 A 108.00 108.00 0 1 1 349.53 316.00"
+          fill="none" stroke="#1E293B" stroke-width="24" stroke-linecap="round"/>
+
+    <!-- Concentric inner dial tick ring (cx=256, cy=262, r=80) -->
+    <path d="M 186.72 302.00 A 80.00 80.00 0 1 1 325.28 302.00"
+          fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-dasharray="3 16" stroke-linecap="round" opacity="0.48"/>
+
+    <!-- Concentric luminous active telemetry gauge arc (150 -> 332 deg) -->
+    <path d="M 162.47 316.00 A 108.00 108.00 0 1 1 351.36 211.30"
+          fill="none" stroke="url(#rp-arc)" stroke-width="24" stroke-linecap="round" filter="url(#rp-glyph-glow)"/>
+    <!-- Crisp white-cyan inner specular core along the exact same active arc -->
+    <path d="M 162.47 316.00 A 108.00 108.00 0 1 1 351.36 211.30"
+          fill="none" stroke="#E0F2FE" stroke-width="4.5" stroke-linecap="round" opacity="0.60"/>
+
+    <!-- Concentric high-load peak accent segment (354 -> 390 deg) -->
+    <path d="M 363.41 250.71 A 108.00 108.00 0 0 1 349.53 316.00"
+          fill="none" stroke="#2BEEF6" stroke-width="24" stroke-linecap="round" opacity="0.24"/>
+
+    <!-- Sculpted telemetry needle anchored on exact hub (256, 262) pointing along 332 deg -->
+    <polygon points="260.93,271.27 251.07,252.73 332.06,217.60 335.34,223.78" fill="url(#rp-needle)" filter="url(#rp-glyph-glow)"/>
+    <circle cx="256.0" cy="262.0" r="22" fill="#0B1120" stroke="url(#rp-arc)" stroke-width="7.5"/>
+    <circle cx="256.0" cy="262.0" r="8.5" fill="#F8FAFC"/>
+
+    <!-- Ultra-wide 8.8" secondary IPS display bezel & live bars -->
+    <rect x="116" y="352" width="280" height="54" rx="17" fill="#0D1426" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="4"/>
+    <!-- Left cyan primary telemetry readout bar -->
+    <rect x="134" y="368" width="142" height="22" rx="11" fill="url(#rp-bar)"/>
+    <!-- Secondary sensor pill -->
+    <rect x="290" y="368" width="44" height="22" rx="11" fill="#38BDF8" opacity="0.45"/>
+    <!-- Live pulse status LED -->
+    <circle cx="364" cy="379" r="11" fill="#2BEEF6" opacity="0.30"/>
+    <circle cx="364" cy="379" r="6" fill="#2BEEF6"/>
+  </g>
+
+  </g>
+
+  <!-- Architectural Hairline Divider -->
+  <rect x="242" y="42" width="1.6" height="156" fill="url(#runapanel-hdr-div)"/>
+
+  <!-- Kicker + Title + Subtitle + Feature Pills -->
+  <g>
+    <rect x="276" y="46" width="24" height="4" rx="2" fill="url(#runapanel-hdr-accent)"/>
+    <text x="310" y="53"
+          font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, monospace"
+          font-weight="600" font-size="14.5" letter-spacing="0.18em"
+          fill="#2BEEF6">TELEMETRY · HARDWARE DISPLAY</text>
+
+    <text x="276" y="114"
+          font-family="'Space Grotesk', 'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif"
+          font-weight="700" font-size="54" letter-spacing="-0.03em"
+          fill="#F8FAFC">RunaPanel</text>
+
+    <text x="276" y="148"
+          font-family="'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif"
+          font-weight="400" font-size="18.5"
+          fill="#94A3B8">Native Rust driver &amp; 30fps Scene Studio for TURZX 8.8&quot; IPS</text>
+
+    <rect x="276" y="172" width="125" height="28" rx="14" fill="#131829" stroke="#2BEEF6" stroke-opacity="0.35" stroke-width="1.2"/><text x="338.5" y="190.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, monospace" font-weight="600" font-size="12.5" letter-spacing="0.06em" fill="#CBD5E1">RUST NATIVE</text>
+    <rect x="411" y="172" width="86" height="28" rx="14" fill="#131829" stroke="#2BEEF6" stroke-opacity="0.35" stroke-width="1.2"/><text x="454.0" y="190.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, monospace" font-weight="600" font-size="12.5" letter-spacing="0.06em" fill="#CBD5E1">WINUSB</text>
+    <rect x="507" y="172" width="107" height="28" rx="14" fill="#131829" stroke="#2BEEF6" stroke-opacity="0.35" stroke-width="1.2"/><text x="560.5" y="190.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, monospace" font-weight="600" font-size="12.5" letter-spacing="0.06em" fill="#CBD5E1">30FPS HUD</text>
+    <rect x="624" y="172" width="116" height="28" rx="14" fill="#131829" stroke="#2BEEF6" stroke-opacity="0.35" stroke-width="1.2"/><text x="682.0" y="190.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, monospace" font-weight="600" font-size="12.5" letter-spacing="0.06em" fill="#CBD5E1">1.5 MB BIN</text>
+  </g>
+</svg>

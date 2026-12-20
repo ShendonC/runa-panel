@@ -1,0 +1,19 @@
+{
+  "id": "runa_obsidian",
+  "name": "Runa Obsidian OLED (Telemetry Suite)",
+  "layout": "editorial_right",
+  "video_file": null,
+  "preview_image": null,
+  "fps": 30,
+  "palette": {
+    "primary": "#F8FAFC",
+    "gold": "#38BDF8",
+    "cpu_accent": "#2BEEF6",
+    "gpu_accent": "#38BDF8",
+    "muted": "#9AA4BC"
+  },
+  "show_sparklines": true,
+  "show_clock": true,
+  "show_network": true,
+  "show_disk": true
+}

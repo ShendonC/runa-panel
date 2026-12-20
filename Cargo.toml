@@ -1,0 +1,47 @@
+[package]
+name = "runa-panel"
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+description = "Ultra-lightweight native WinUSB driver, HUD renderer, and local Scene Studio for TURZX 8.8 inch (1920x480) USB LCD displays"
+
+[dependencies]
+ab_glyph = "0.2"
+cbc = "0.1"
+chrono = "0.4"
+cipher = { version = "0.4", features = ["block-padding"] }
+des = "0.8"
+image = { version = "0.25", default-features = false, features = ["png"] }
+png = "0.17"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tiny-skia = "0.11"
+
+[dependencies.windows-sys]
+version = "0.59"
+features = [
+    "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Devices_Usb",
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_NetworkManagement_Ndis",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Performance",
+    "Win32_System_Power",
+    "Win32_System_Registry",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "unwind"
